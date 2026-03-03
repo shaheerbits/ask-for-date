@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --color-hue-value: 155;
+  --color-saturation-value: 50%;
+
+  --color-bg: hsl(var(--color-hue-value), var(--color-saturation-value), 96%);
+  --color-primary: hsl(var(--color-hue-value), var(--color-saturation-value), 42%);
+  --color-text: hsl(var(--color-hue-value), var(--color-saturation-value), 12%);
+  --color-caption: hsl(var(--color-hue-value), var(--color-saturation-value), 22%, 0.500);
+  --color-shadow: hsla(var(--color-hue-value), 10%, 72%, 0.300);
+  --color-border: hsl(var(--color-hue-value), var(--color-saturation-value), 86%);
+
+  --image-size: 240px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-primary);
+}
+
+body {
+  background-color: var(--color-bg);
+  padding: 1em;
+  overflow-x: hidden;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+.jetbrains {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.page {
+  margin: auto;
+  padding: 2em;
+  max-width: 600px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: var(--color-primary);
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+  color: var(--color-primary);
+}
+
+h5 {
+  font-size: 1rem;
+  color: var(--color-primary);
+}
+
+p {
+  font-family: 'JetBrains Mono', sans-serif;
+  font-size: 1rem;
+}
+
+.photocard {
+  position: relative;
+  top: 0;
+  margin-block: 4em;
+  display: inline-block;
+  padding: 1em;
+  width: auto;
+  background-color: white;
+  box-shadow: 0 8px 16px var(--color-shadow);
+  transition: all 100ms;
+  animation-name: animate;
+  animation-duration: 3s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.photocard:hover {
+  scale: 1.25;
+  rotate: 5deg !important;
+  z-index: 10;
+}
+
+.photocard img {
+  width: var(--image-size);
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.photocard .caption {
+  font-family: 'Pacifico', sans-serif;
+  font-size: 2.25rem;
+  color: var(--color-caption);
+}
+
+.photocard .sticker-top-left {
+  display: inline-block;
+  position: absolute;
+  translate: -35% -35%;
+  inset: 0 auto auto 0;
+  width: 80px;
+  aspect-ratio: 1;
+  rotate: -25deg;
+}
+
+.photocard .sticker-bottom-right {
+  display: inline-block;
+  position: absolute;
+  translate: 35% 35%;
+  inset: auto 0 0 auto;
+  width: 100px;
+  aspect-ratio: 1;
+  rotate: 45deg;
+}
+
+.overlap {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  height: 600px;
+  margin-inline: auto;
+}
+
+.overlap > article {
+  position: absolute;
+}
+
+.overlap > article:nth-child(1) {
+  inset: 0 auto auto 0;
+}
+
+.overlap > article:nth-child(2) {
+  inset: 15% 0 auto auto;
+}
+
+.ask-for-date {
+  margin: 3em auto;
+  padding: 2em 1em;
+  background-color: white;
+  box-shadow: 0 8px 16px var(--color-shadow);
+  border: 2px solid var(--color-border);
+  border-radius: 15px;
+}
+
+.ask-for-date .image {
+  margin-top: 2em;
+  margin-inline: auto;
+  width: 75px;
+}
+
+.ask-for-date .image img {
+  max-width: 100%;
+}
+
+.ask-for-date .buttons {
+  margin-top: 2em;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.ask-for-date .buttons button {
+  position: relative;
+  padding: 0.75em 1em;
+  min-width: 200px;
+  border: none;
+  font-family: 'JetBrains Mono', sans-serif;
+  border-radius: 7.5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 700;
+  color: rgb(33, 33, 33);
+}
+
+.ask-for-date .yes-btn {
+  background-color: hsl(288, 100%, 85%);
+  transition: background-color 200ms linear;
+}
+
+.ask-for-date .yes-btn:hover {
+  background-color: hsl(288, 100%, 78%);
+}
+
+.ask-for-date .no-btn {
+  transition: all 200ms linear;
+  inset: 0;
+  background-color: hsl(0, 73%, 77%);
+}
+
+.ask-for-date .no-btn:hover {
+  background-color: hsl(0, 73%, 68%);
+}
+
+@media (min-width: 501px) {
+  h3 {
+    font-size: 1.75rem;
+  }
+
+  h4 {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+  }
+
+  h5 {
+    font-size: 1.25rem;
+    color: var(--color-primary);
+  }
+
+  p {
+    font-family: 'JetBrains Mono', sans-serif;
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 500px) { 
+  .overlap {
+    height: 700px;
+  }
+  
+  .overlap > article:nth-child(2) {
+    inset: 30% 0 auto auto;
+    animation: animateX 3s linear infinite;
+  }
+
+  .ask-for-date {
+    padding-bottom: 3em;
+  }
+
+  .ask-for-date .yes-btn {
+    right: 0;
+  }
+
+  .ask-for-date .no-btn {
+    display: none;
+  }
+}
+
+@keyframes animate {
+  from {
+    top: 20px;
+  }
+
+  50% {
+    top: 0px;
+  }
+
+  to {
+    top: 20px;
+  }
+}
+
+@keyframes animateX {
+  from {
+    top: 30%;
+  }
+
+  50% {
+    top: 35%;
+  }
+
+  to {
+    top: 30%px;
+  }
+}
