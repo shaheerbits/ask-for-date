@@ -1,16 +1,74 @@
-# React + Vite
+# Ask For Date 🗓️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and stylish React app built with [Vite](https://vitejs.dev) that lets users pick a date in a friendly interface. This repository hosts the source code, live preview, and assets for the project.
 
-Currently, two official plugins are available:
+![Screenshot 1](public/screenshots/Screenshot%202026-03-04%20023528.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- Clean React components using functional patterns
+- Vite-powered fast development server with HMR
+- Minimal ESLint configuration for quality code
+- Responsive layout with beautiful cards and date picker
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Technologies
 
-## Expanding the ESLint configuration
+- **Framework:** React 18+
+- **Bundler:** Vite
+- **Styling:** CSS modules (and plain CSS)
+- **Linting:** ESLint with recommended rules
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📁 Project Structure
+
+```
+src/
+├── App.jsx           # Main component
+├── components/       # Reusable UI pieces
+│   ├── AskForDate.jsx
+│   └── Photocard.jsx
+├── index.css         # Global styles
+└── main.jsx          # Entry point
+```
+
+## 📸 Screenshots
+
+![Date Picker](public/screenshots/Screenshot%202026-03-04%20023550.png)
+
+Adds a visual touch to the repository showcasing the UI.
+
+![Another View](public/screenshots/Screenshot%202026-03-04%20023602.png)
+
+## 💡 Getting Started
+
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/shaheerbits/ask-for-date.git
+   cd ask-for-date
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open [http://localhost:5173](http://localhost:5173) to view the app.
+
+## 📦 Build
+
+```bash
+npm run build
+```
+
+## ✅ Contributing
+
+Feel free to open issues or submit pull requests. Check the existing components in `src/components` to see how things are structured.
+
+## 📄 License
+
+This project is open source under the MIT License.
+
+---
+
+*Happy coding!*
